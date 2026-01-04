@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/nini430/learn-git-in-depth/issues"
   },
-  "homepage": "https://github.com/nini430/learn-git-in-depth#readme"
+  "homepage": "https://github.com/nini430/learn-git-in-depth#readme",
+  "dependencies": {
+    "mongoose": "^9.1.1"
+  }
 }
